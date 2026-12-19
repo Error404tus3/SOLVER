@@ -21,7 +21,8 @@ from telegram.ext import (
 # SETTINGS
 # ============================================================
 
-TOKEN = "9223517280:AAEgX86FeEvyW-z398-WZH0KOWDlm93T-d8"
+import os
+TOKEN = os.environ["9223517280:AAEgX86FeEvyW-z398-WZH0KOWDlm93T-d8"]
 
 SUM_TIMEOUT = 6
 MAX_SUM_TERMS = 10000
