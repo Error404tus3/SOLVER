@@ -22,7 +22,7 @@ from telegram.ext import (
 # ============================================================
 
 import os
-TOKEN = os.environ["9223517280:AAEgX86FeEvyW-z398-WZH0KOWDlm93T-d8"]
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 
 SUM_TIMEOUT = 6
 MAX_SUM_TERMS = 10000
